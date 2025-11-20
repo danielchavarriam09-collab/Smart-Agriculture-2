@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Irrigation Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <div class="header-icon">
+      <svg viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="28" stroke="#ffffffaa" stroke-width="4"/>
+        <path d="M32 50 C10 30, 22 12, 32 6 C42 12, 54 30, 32 50Z" fill="#4caf50"/>
+      </svg>
+  </div>
+
+  <h1>Smart Irrigation Dashboard</h1>
+
+  <div class="cards">
+    <div class="sensor-card">
+      🌡️ Temperatura <br>
+      <span id="temp" class="value">--</span> °C
+    </div>
+
+    <div class="sensor-card">
+      💧 Humedad Ambiente <br>
+      <span id="hum" class="value">--</span> %
+    </div>
+
+    <div class="sensor-card">
+      🌱 Humedad del Suelo <br>
+      <span id="soil" class="value">--</span>
+
+      <!-- BARRA DE HUMEDAD -->
+      <div class="soil-bar-container">
+        <div id="soil-bar" class="soil-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="control-card">
+      <h3>🚿 Control de Riego</h3>
+      <button id="riego-btn">Activar Riego</button>
+  </div>
+
+  <h2>📊 Gráficas en Tiempo Real</h2>
+
+  <div class="charts">
+      <canvas id="tempChart"></canvas>
+      <canvas id="humChart"></canvas>
+      <canvas id="soilChart"></canvas>
+  </div>
+
+  <footer>Desarrollado por Daniel Chavarría © 2025</footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
